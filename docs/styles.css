@@ -131,7 +131,6 @@ p { margin: 0 0 .5rem; }
   min-height: 260px;
   place-items: center;
   overflow: hidden;
-  border: 1px dashed rgba(255, 255, 255, .45);
   color: rgba(255, 255, 255, .88);
   background: linear-gradient(135deg, #76756d, #373c39);
 }
